@@ -1,0 +1,16 @@
+{
+  "illustrative": true,
+  "model": {
+    "confirmation": "Zero to eight independently confirmed candidates after opening review",
+    "exit": "Target, stop, or 10:05 AM Eastern reference",
+    "execution": "Published entry verified after publication; not broker fills"
+  },
+  "summary": {
+    "note": "No historical performance claims. Preserve each session policy and separate study outcomes.",
+    "eventsToJoin": [
+      "confirmed_buys.created",
+      "quick_exit_results.created"
+    ]
+  },
+  "disclaimer": "Fictional teaching example only. Past performance does not guarantee future results."
+}
