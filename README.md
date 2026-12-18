@@ -142,3 +142,5 @@ MIT applies to this repository's public materials — see [LICENSE](LICENSE). It
 ## ⚠️ Disclaimer
 
 This repository is for educational and software-development purposes only. Nothing here is financial advice, investment advice, or a recommendation to buy, sell, hold, or trade any security. Trading involves substantial risk — you can lose money. Past performance and sample results do not guarantee future performance. Test everything in a paper trading environment before using real capital. Full text: [DISCLAIMER.md](DISCLAIMER.md).
+
+<!-- Last updated: 2026-12-18 -->
